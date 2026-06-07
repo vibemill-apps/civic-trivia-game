@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #1a1a2e;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#app {
+    width: 100%;
+    max-width: 698px;
+    padding: 1rem;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+h1 {
+    font-size: 1.8rem;
+    color: #4fc3f7;
+}
+
+#score-display, #timer-display {
+    font-size: 1.2rem;
+    background: #16213e;
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+}
+
+#game-area {
+    background: #0f3460;
+    border-radius: 16px;
+    padding: 2rem;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+#question-text {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+
+.answer-btn {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    margin: 0.5rem auto;
+    padding: 0.8rem;
+    font-size: 1rem;
+    background: #1a1a2e;
+    color: #e0e0e0;
+    border: 2px solid #4fc3f7;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.answer-btn:hover {
+    background: #4fc3f7;
+    color: #1a1a2e;
+}
+
+.answer-btn:active {
+    transform: scale(0.97);
+}
+
+.answer-btn.correct {
+    background: #66bb6a;
+    border-color: #66bb6a;
+    color: #1a1a2e;
+}
+
+.answer-btn.wrong {
+    background: #ef5350;
+    border-color: #ef5350;
+    color: #1a1a2e;
+}
+
+#game-over {
+    display: none;
+}
+
+#game-over.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+#game-over h2 {
+    font-size: 2rem;
+    color: #4fc3f7;
+}
+
+#game-over p {
+    font-size: 1.2rem;
+}
+
+#initials-input {
+    padding: 0.5rem;
+    font-size: 1.2rem;
+    width: 80px;
+    text-align: center;
+    text-transform: uppercase;
+    background: #1a1a2e;
+    color: #e0e0e0;
+    border: 2px solid #4fc3f7;
+    border-radius: 8px;
+}
+
+#save-score-btn, #restart-btn {
+    padding: 0.6rem 1.5rem;
+    font-size: 1rem;
+    background: #4fc3f7;
+    color: #1a1a2e;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#save-score-btn:hover, #restart-btn:hover {
+    background: #81d4fa;
+}
+
+footer {
+    margin-top: 1.5rem;
+}
+
+#leaderboard {
+    background: #16213e;
+    border-radius: 12px;
+    padding: 1rem;
+}
+
+#leaderboard h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #4fc3f7;
+}
+
+#leaderboard-list {
+    list-style: decimal;
+    padding-left: 1.5rem;
+}
+
+#leaderboard-list li {
+    margin: 0.3rem 0;
+    font-size: 0.95rem;
+}
